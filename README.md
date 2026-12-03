@@ -1,27 +1,23 @@
-### Hi, I'm Saad 👋
+## Hi, I'm Saad 👋
 
-AI Engineer based in London, building production-grade LLM and agentic systems.
+**AI Engineer in London.** I build LLM agents, RAG pipelines and the evaluation around them, and take them from a vague problem to a system running in production.
 
-I design and ship AI agents, RAG pipelines, and LLM-powered tools end to end — from scoping ambiguous problems with stakeholders through to deployed systems running in production. I've worked across healthcare, legal, fintech, and ecommerce, and I care about the unglamorous parts that make AI actually work: evaluation, grounding, reliability, and knowing when *not* to reach for an LLM.
+I've shipped AI across healthcare, legal, fintech and e-commerce. The part I care most about is what makes it trustworthy: evals, grounding, guardrails, and knowing when *not* to use an LLM.
 
----
+### What I build
 
-### 🛠️ What I work with
+- **Agents**: LangGraph workflows with tool use, human-in-the-loop approval gates and traceable runs
+- **RAG over messy documents**: ingestion (including scanned PDFs and OCR), retrieval and grounded Q&A
+- **Document automation**: turning PDFs and spreadsheets into structured data, reports and slide decks
+- **Applied deep learning**: hybrid image + metadata models for colorectal cancer subtype classification
 
-**AI & LLMs** — LangGraph, LangChain, RAG pipelines, agentic architectures, prompt engineering, LLM evaluation
-**ML & DL** — PyTorch, TensorFlow, Transformers, NLP, Computer Vision
-**Languages & Data** — Python, SQL, JavaScript · PostgreSQL, MongoDB · Vector DBs (FAISS, Pinecone, pgvector)
-**Cloud & Backend** — AWS (EC2, S3, RDS, Lambda), Docker, CI/CD · FastAPI, Django, Flask
+### Stack
 
----
+**AI**: LangGraph · LangChain · OpenAI & Anthropic APIs · RAG · evals<br>
+**ML**: PyTorch · TensorFlow · Transformers · computer vision<br>
+**Data**: Python · SQL · PostgreSQL · pgvector · FAISS · Pinecone<br>
+**Infra**: FastAPI · Docker · AWS (Lambda, S3, RDS, EC2) · CI/CD
 
-### 🌱 Currently
+### Get in touch
 
-Focused on going deep on agentic systems, retrieval, and production AI infrastructure.
-
----
-
-### 📫 Get in touch
-
-- **Email** — saadmuhammad451@gmail.com
-- **LinkedIn** — [linkedin.com/in/saad-muhammad](https://www.linkedin.com/in/saad-muhammad/)
+[LinkedIn](https://www.linkedin.com/in/saad-muhammad/) · saadmuhammad451@gmail.com
