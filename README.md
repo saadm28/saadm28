@@ -8,7 +8,7 @@ I've shipped AI across healthcare, legal, fintech and e-commerce. The part I car
 
 **[rag-eval-lab](https://github.com/saadm28/rag-eval-lab)**: which PDF parsing, chunking and embedding choices actually find the right page in bank 10-K filings? It's a controlled study over 2,942 pages and 309 questions, with confidence intervals and multiple-comparison correction, and it runs locally for $0. The main finding: the embedding model moved quality the most, while a parser 5× slower was not detectably better.
 
-**[CRC_Hybrid_Model](https://github.com/saadm28/CRC_Hybrid_Model)**: predicting microsatellite instability (MSI) in colorectal cancer from tissue slides and clinical data. It uses CNN transfer learning on 193k TCGA pathology images plus a hybrid patient-level model. It caught every MSI case among held-out patients, and its top clinical features match known MSI biology. This was my MSc research at the University of Sheffield.
+**[crc-msi-classification](https://github.com/saadm28/crc-msi-classification)**: predicting microsatellite instability (MSI) in colorectal cancer from tissue slides and clinical data. It uses CNN transfer learning on 193k TCGA pathology images plus a hybrid patient-level model. It caught every MSI case among held-out patients, and its top clinical features match known MSI biology. This was my MSc research at the University of Sheffield.
 
 ### What I build
 
